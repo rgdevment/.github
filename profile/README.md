@@ -5,8 +5,8 @@ Same person, same projects, new name. Everything that lived here moved to **[git
 | App | What it does | Site |
 | :-- | :-- | :-- |
 | [Tisty](https://github.com/rgment-dev/Tisty) | Notes, documents and tasks in local Markdown, shared with your AI agent | [tisty.app](https://www.tisty.app/) |
-| [TaBear](https://github.com/rgment-dev/LinkUnbound) | Chooses which browser opens every link | [tabear.app](https://www.tabear.app/) |
-| [CoPanda](https://github.com/rgment-dev/CopyPaste) | A clipboard manager for Windows and macOS | [copanda.app](https://www.copanda.app/) |
+| [TaBear](https://github.com/rgment-dev/Tabear) | Chooses which browser opens every link | [tabear.app](https://www.tabear.app/) |
+| [CoPanda](https://github.com/rgment-dev/CoPanda) | A clipboard manager for Windows and macOS | [copanda.app](https://www.copanda.app/) |
 
 This organization keeps the old name so that installed apps and old links go on working. Nothing new is published here.
 
